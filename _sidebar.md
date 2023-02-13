@@ -1,2 +1,4 @@
-[Home](./Home.md)
-[Week1](./week1.md)
+
+## Het proces
+- [Home](./Home.md)
+- [Week 1](./week1.md)
