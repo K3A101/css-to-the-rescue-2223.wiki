@@ -17,7 +17,7 @@ De CSS technieken die ik ga gebruiken zijn:
 
 
 ## Eerste schetsen
-<img src="./images/schets-v1.png" >
+<img src="../images/schets-v1.png" >
 
 ### Toelichting
 Hier heb ik een aantal ideeen voor mijn opdracht geschets.
