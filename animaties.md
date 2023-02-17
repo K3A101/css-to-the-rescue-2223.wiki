@@ -1,0 +1,85 @@
+# Pixel Art
+Om pixel art moet je verschillende box-shadows waarde opstappelen. 
+```css
+/* Pixels */
+section:nth-of-type(1) figure {
+    width: 1em;
+    aspect-ratio: 1;
+    background-color: hotpink;
+    box-shadow:
+        0 0 0 blue,
+         1em 0 0 yellow, /*  Een rij  heeft zes  pixels */
+        2em 0 0 lightpink,
+        3em 0 0 black,
+        4em 0 0 pink,
+        5em 0 0 purple,
+        6em 0 0 dodgerblue,
+
+        0 1em 0 blue,
+        1em 1em 0 olive,
+        2em 1em 0 red,
+        3em 1em 0 turquoise,
+        4em 1em 0 pink,
+        5em 1em 0 white,
+        6em 1em 0 coral,
+
+        0 -1em 0 blue,
+        1em -1em 0 darkgreen,
+        2em -1em 0 darkmagenta,
+        3em -1em 0 salmon,
+        4em -1em 0 lawngreen,
+        5em -1em 0 white,
+        6em -1em 0 coral;
+
+    animation-name: pixels;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+
+}
+
+
+```
+Om de pixelart te maken heb ik gebruikt gemaakt van box-shadow. De element zelf heeft een `width` van 1em. Dus alle andere box-shadows zijn ook een width. Je kan een box-shadows opstappelen. Je moet alleen positioneren en de blur bij 0 laten zoals de schaduwen scherp blijven. 
+
+
+```css
+box-shadow: x y blur spread color;
+/* De waardes in een box-shadow */
+
+```
+
+Voor de pixels had ik alleen de x,y en de color nodig. Met de X-axis en de Y-axis, positioneer je de shduw ergens. In mij geval heb ik na de element (x-axis) zeven schaduwen en in de y(axis) drie rijen.
+Dus tot nu toe heb ik drie rijen met zeven pixels. 
+
+Voor de animatie heb ik dezelfde gedaan, alleen per keyframes de kleur van de pixels verandert. 
+
+
+---
+# 3D Animation 1
+Om 3D animation te maken in CSS moest ik een aantal dingen voorbereiden. 
+Ten eerste moet je een een scene opstellen dus de container. In de scene moet je een 3d omgeving maken, dat doe ik met de property `perspective`. Verder heb 
+
+
+# :has() selector
+```css
+
+body:has(#blue:checked) figure>figure {
+    background-color: rgb(112, 114, 231);
+
+
+}
+
+body:has(#pink:checked) figure>figure {
+    background-color: rgb(223, 37, 161);
+
+
+}
+
+body:has(#blue:checked):has(#pink:checked) figure>figure {
+    background-color: orange;
+}
+```
+
+# 
