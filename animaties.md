@@ -124,6 +124,24 @@ section:nth-of-type(4) figure {
 }
 /* Ik probeerde hier de plek van de kleur te veranderen, maar ik moet gewoon de background-position veranderen 
 in de keyframes */
+
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 0%;
+
+    }
+
+ 50% {
+    background-position: 0%  0%;
+    background: dodgerblue, crimson, yellow, lime, dodgerblue, purple, crimson, yellow, lime;
+ }
+    100% {
+        background-position: 0% 0;
+          background: lime, dodgerblue, purple, crimson, yellow, lime, dodgerblue, purple, crimson, yellow;
+    }
+}
+
 ```
 
 <img src="../images/gradient-v1.png">
