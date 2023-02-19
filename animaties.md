@@ -82,4 +82,48 @@ body:has(#blue:checked):has(#pink:checked) figure>figure {
 }
 ```
 
-# 
+# Gradient animation
+
+Hier probeerde animatie te maken met radial gradient, door de positie van de kleurstoppen te veranderen.
+Alleen het werkt niet helemaal. 
+Hier is de code:
+
+```css
+section:nth-of-type(4) figure {
+    width: 5em;
+    height: 5em;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    /* background-image: radial-gradient(crimson 0% 10%, yellow 10% 20%,  lime 20% 30%, dodgerblue 30% 40%, purple 40% 50%,crimson 60% 70%,
+    yellow 70% 80%,
+    lime 80% 90%,
+    dodgerblue 90% 100%); */
+
+    background: radial-gradient(crimson, yellow, lime, dodgerblue, purple, crimson,
+            yellow,
+            lime,
+            dodgerblue);
+    animation: rainbow 3s infinite linear;
+
+    background-size: 400% 400%;
+    /* background-position: 0%; */
+}
+
+
+
+
+@keyframes rainbow {
+    50% {
+        background: dodgerblue, crimson, yellow, lime, dodgerblue, purple, crimson, yellow, lime;
+
+    }
+
+    100% {
+        background: lime, dodgerblue, purple, crimson, yellow, lime, dodgerblue, purple, crimson, yellow;
+    }
+}
+/* Ik probeerde hier de plek van de kleur te veranderen, maar ik moet gewoon de background-position veranderen 
+in de keyframes */
+```
+
+<img src="../images/gradient-v1.png">
