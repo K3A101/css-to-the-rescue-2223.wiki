@@ -185,3 +185,40 @@ section:nth-of-type(3) article:nth-of-type(4) article:hover {
     transform: rotateX(0deg);
 }
 ```
+
+# Draaiende gradient
+In mijn project ging ik even gaan spelen met conic-gradient, ik wilde dat de gradient in de achtergrond gaat draaien. 
+Ten eerste heb ik conic-gradient gebruikt, en heb ik een custom angle gegeven die start bij 0. De `--angle` properties start bij 0 en ik wil de angle van de gradient animeren. En dat kan niet in een normale geval. Dus ik moet `@property` gebruiken.  Bij de `@property` vertel ik aan de browser dat ik de angle van de gradient wil animeren. 
+
+```css
+
+
+section:nth-of-type(3) {
+    position: relative;
+    background: repeating-conic-gradient(from var(--angle, 0deg) at 42% 65%,
+            var(--dark-blue) 0deg 10deg,
+            slateblue 10deg 20deg,
+            var(--dark-blue) 20deg 30deg);
+
+            animation: rotating-gradient 10s infinite linear;
+}
+
+@keyframes rotating-gradient {
+    0% {
+        --angle: 0deg;
+    }
+
+    100% {
+        --angle: 360deg;
+    }
+}
+
+/* Vertel de browser dat je de angle van de gradient wil animeren  */
+@property --angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+```
+
+<img src="#"/>
