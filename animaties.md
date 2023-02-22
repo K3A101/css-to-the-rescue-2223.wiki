@@ -145,3 +145,43 @@ in de keyframes */
 ```
 
 <img src="../images/gradient-v1.png">
+
+
+---
+## Beschrijvingen laten flippen
+In sommige vakjes heb ik een korte beschrijving geplaats die context geven over de soort vuurwerk die aan de gaan de is.
+
+Omdat te doen heb ik de article genest binnen een andere article element. En daardoor een 3d omgeving gemaakt met `perspective` en `transform-style: preserve-3d`. Verder heb ik bij de tekst een transform: translateX() gegeven, om een flip effect te creeren. 
+
+
+```html
+
+  <article>     
+        <article> Ballonnetjes </article>
+  </article>
+
+```
+
+
+```css
+/* Stijling voor de container */
+section:nth-of-type(3) article:nth-of-type(4) {
+    position: absolute;
+    bottom: 1.5em;
+    right: 1.5em;
+   
+}
+/* Stijling voor de Childelementem */
+section:nth-of-type(3) article:nth-of-type(4) article {
+    border-radius: 1em;
+    background-color: rgba(255, 255, 255, 0.53);
+    padding: 2em;
+    transform: rotateX(85deg);
+    transition: all 900ms cubic-bezier(0.860, -0.600, 0.065, 1.415);
+}
+
+section:nth-of-type(3) article:nth-of-type(4) article:hover {
+    cursor: pointer;
+    transform: rotateX(0deg);
+}
+```
