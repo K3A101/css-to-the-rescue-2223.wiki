@@ -144,7 +144,7 @@ in de keyframes */
 
 ```
 
-<img src="../images/gradient-v1.png">
+<img src="https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/gradient-v1.png">
 
 
 ---
