@@ -51,11 +51,11 @@ Die waren:
 Om animatie in css te maken, gebruiken we `@keyframes`. Zoals bij animaties programmas bepaal je aantal keyframes en je zeg het wat moet 
 gebeuren. 
 
-<img src="../images/eerste-experimenten.png">
+<img src="https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/eerste-experimenten.png">
 Hier ben ik begonnen met ik begonnen met de eerste tween animaties voor mijn interactieve vuurwerkshows. Het zijn animatie die ik heb geleerd tijdens de thema sessie van Sanne. 
 
 Bij de eerste section heb ik een soort van pixel animatie maken met behulp van box-shadows. Daarna probeer ik de box-shadow te animeren met @keyframes. 
 
 Bij de tweede section heb ik de vierkant op een 3D ruimte gedraaid. Ik heb de property `transform-style: preserve-3d` gebruikt bij. Dus wanneer ik de `transform` property gebruikt het gebeurd het allemaal in een driedimensionale ruimte. Dus bij de tweede section heb je een flip effect met de rotate bij de X-Axis.
 
-<img src="../images/interactie.png">
+<img src="https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/interactie.png">
