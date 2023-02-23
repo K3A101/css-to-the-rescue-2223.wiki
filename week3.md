@@ -7,4 +7,20 @@ Gedaan:
 
 
 ## Gradients
-In de volgende vakjes van mijn vuurwerk
+In de volgende vakjes van mijn vuurwerk showcase ging ik meer experimenteren met gradients. Ook heb ik de gradients geanimeerd en verschillende nieuwe dingen geleerd. Eerst heb ik een onderzoek gedaan over gradients in css om de samenstelling  van de properties beter te begrijpen en daarna in de schowcase te implementeren. Verder heb ik ook de workshop over gradients deelgenomen om meer gericht kennis krijgen. 
+
+Hieronder zijn verschillende experimenten die ik heb geprobeerd:
+
+
+
+ 
+
+## 6 gradients
+- `Linear-gradient()`
+- `radial-gradient()`
+- `conic-gradient()`
+- `repeating-linear-gradient()`
+- `repeating-radial-gradient()`
+- `repeating-conic-gradient()`
+
+Om de gradients te animeren kan ik de position en de size animeren. 
