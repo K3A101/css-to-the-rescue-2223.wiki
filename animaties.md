@@ -222,3 +222,48 @@ section:nth-of-type(3) {
 ```
 
 <img src="#"/>
+
+
+---
+# Vuurwerk in de park
+
+```css
+/* Het landschap*/
+section:nth-of-type(6) {
+    position: relative;
+    background-image:
+        linear-gradient(transparent 0 71%,
+            rgb(42, 121, 48) 70% 0),
+
+        radial-gradient(circle at 50% 100%,
+            #18dcff,
+            #a1bdff,
+            #5c20aa);
+}
+
+
+/* Het tapijt */
+section:nth-of-type(6) figure figure {
+    /* position: absolute; */
+    transform: rotateX(70deg);
+
+    block-size: 22em;
+    aspect-ratio: 1;
+    background-color: #6565d6;
+    /* border-radius: 0 0 2em 2em; */
+
+    /* de picnic tapijt */
+    background-image:
+        conic-gradient(from 45deg,
+            white 0% 25%,
+            crimson 26% 50%,
+            white 51% 75%,
+            crimson 76% 100%);
+
+
+    background-size:
+        3em 3em;
+}
+
+
+```
