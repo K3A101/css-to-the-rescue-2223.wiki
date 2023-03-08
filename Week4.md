@@ -202,3 +202,167 @@ De onderdelen:
 
 ![](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/vakje-7.png)
 
+Hier is de code voor het maken van deze onderdeel:
+```css
+
+/* het landschap */
+section:nth-of-type(7) {
+    position: relative;
+    background-image:
+        linear-gradient(180deg,
+            transparent 0 90%,
+            rgb(0, 0, 0) 90%),
+
+        linear-gradient(180deg,
+            #2c82dd,
+            #ff00dd,
+            orange)
+}
+
+/* Eerste berg */
+section:nth-of-type(7) article:nth-of-type(1) {
+    bottom: 1em;
+    left: 0;
+    background-color: black;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    height: 10em;
+    width: 20em;
+}
+
+/* Tweede Berg */
+section:nth-of-type(7) article:nth-of-type(2) {
+    bottom: 1em;
+    right: 0;
+    background-color: black;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    height: 20em;
+    width: 30em;
+}
+
+/* Alle container van de balletjes*/
+section:nth-of-type(7) article {
+    perspective: 10em;
+    transform-style: preserve-3d;
+    position: absolute;
+}
+
+/* Alle balletjes */
+section:nth-of-type(7) article figure {
+    width: 5em;
+    height: 5em;
+    background-color: white;
+    background-image:
+        linear-gradient(45deg,
+            white,
+            salmon);
+    border-radius: 50%;
+}
+
+section:nth-of-type(7) article:nth-of-type(3),
+section:nth-of-type(7) article:nth-of-type(4),
+section:nth-of-type(7) article:nth-of-type(5) {
+    perspective: 10em;
+    transform-style: preserve-3d;
+    position: absolute;
+    animation-name: omhoog-gaan;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+
+/* Eerste balletje */
+section:nth-of-type(7) article:nth-of-type(3) {
+    bottom: 1em;
+    left: 15%;
+    z-index: -2;
+}
+
+section:nth-of-type(7) article:nth-of-type(3) figure {
+    border-radius: 50%;
+    transform-origin: top center;
+    animation-name: spinnen-1;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Tweede balletje */
+section:nth-of-type(7) article:nth-of-type(4) figure {
+    clip-path: polygon(20% 0%, 0% 20%, 30% 50%, 0% 80%, 20% 100%, 50% 70%, 80% 100%, 100% 80%, 70% 50%, 100% 20%, 80% 0%, 50% 30%);
+    border-radius: 50%;
+    transform-origin: center left;
+    animation-name: spinnen-2;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+section:nth-of-type(7) article:nth-of-type(4) {
+    animation-delay: 2s;
+    bottom: 1.5em;
+    left: 50%;
+    z-index: -2;
+}
+
+/* Derde balletje */
+section:nth-of-type(7) article:nth-of-type(5) figure {
+    clip-path: inset(5% 75% 15% 10%);
+    border-radius: 50%;
+    transform-origin: center left;
+    animation-name: spinnen-3;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+section:nth-of-type(7) article:nth-of-type(5) {
+    animation-delay: 3s;
+    bottom: 3em;
+    right: 6%;
+    z-index: -2;
+}
+
+/* Sterretjes */
+section:nth-of-type(7)>div {
+    position: absolute;
+    z-index: -2;
+    left: 20%;
+    top: 20%;
+    width: .2em;
+    height: .2em;
+    aspect-ratio: 1;
+    background-color: var(--white);
+
+    box-shadow:
+        -2em 5em 0 white,
+         5em 7em 0 white,
+         1em -3em 0 white,
+        19em 6em 0 white,
+         8em 3em 0 white,
+        25em -2em 0 white,
+        5em -2em 0 white,
+        -2em 6em 0 white;
+}
+
+@keyframes spinnen-1 {
+    0% {transform: rotateY(0turn);}
+    100% {transform: rotateY(1turn);}
+}
+
+@keyframes spinnen-2 {
+    0% {transform: rotateX(0turn);}
+    100% {transform: rotateX(1turn);}
+}
+
+@keyframes spinnen-3 {
+    0% {transform: rotateZ(0turn);}
+    100% {transform: rotateZ(1turn); }
+}
+
+@keyframes omhoog-gaan {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(-600%);}
+}
+```
+
