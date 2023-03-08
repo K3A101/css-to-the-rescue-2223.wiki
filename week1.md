@@ -32,7 +32,7 @@ De CSS technieken die ik ga gebruiken zijn:
 <img src="https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/schets-v1.png" >
 
 ### Toelichting
-Hier heb ik een aantal ideeen voor mijn opdracht geschets.
+Hier heb ik een aantal ideeën voor mijn opdracht geschets.
 Ik heb technieken van css toegevoegd die ik kan implementeren in mijn project.
 
 ## CSS technieken in mijn schets.
