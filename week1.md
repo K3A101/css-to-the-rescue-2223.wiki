@@ -1,8 +1,20 @@
 # Eindopdracht - Interactieve vuurwerkshow
 
-## Week 1 - Planning
-De opdracht die ik ga kiezen is de Interactieve vuurwerkshow.
+## Week 1 
+De opdracht die ik ga kiezen is de Interactieve vuurwerkshow. In deze week is meer week van planning. Ik heb een lijst gemaakt van css technieken die ik wil leren en mezelf verdiepen. 
 
+## Inhoud
+- [CSS Technieken]()
+- [Code uitdagingen]()
+- [Eerste schetsen]()
+- [CSS Technieken in mijn schets]()
+- [Planning voor komende weken]()
+- [Voortgang 1]()
+- [Idee]()
+
+***
+
+## CSS Technieken
 De CSS technieken die ik ga gebruiken zijn:
 - Prefer-color-scheme
 - Prefer reduced motion
@@ -23,6 +35,7 @@ De CSS technieken die ik ga gebruiken zijn:
 Hier heb ik een aantal ideeen voor mijn opdracht geschets.
 Ik heb technieken van css toegevoegd die ik kan implementeren in mijn project.
 
+## CSS technieken in mijn schets.
 CSS technieken zoals:
 - Scroll-snap
 - prefer color scheme
@@ -33,15 +46,15 @@ CSS technieken zoals:
 - Gradients
 
 
-### Planning
+## Planning voor  komende weken
 - Inspiratie zoeken van andere werken
 - Inspiratie beelden verzamelen
 - Schetsen maken van mogelijke ideeen
 - Ideen kiezen en breakdownschets maken
 - Eerste stukje proberen te coderen
 
-
-# Voortgang 1
+***
+## Voortgang 1
 Stapje van de versie 
 Idee  vakjes met verschillende vuurwerken, dus met animatie en de vakken swipen met scroll-snap. 
 
