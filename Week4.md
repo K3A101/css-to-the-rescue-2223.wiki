@@ -366,7 +366,7 @@ section:nth-of-type(7)>div {
 }
 ```
 ***
-Checkbox verbergen in een button
+### Checkbox verbergen in een button
 Ik heb een manier gevonden om een button te gebruiken in plaats van letterlijk een checkbox input element. Wat ik heb gedaan is een label en een `input type="checkbox"` gemaakt met een id. Ik heb daarna de input element verborgen met `display: none`. Als je op de label klikt dan wordt de verborgen checkbox aangevinkt.
 
 ```html
