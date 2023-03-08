@@ -365,4 +365,37 @@ section:nth-of-type(7)>div {
     100% {transform: translateY(-600%);}
 }
 ```
+***
+Checkbox verbergen in een button
+Ik heb een manier gevonden om een button te gebruiken in plaats van letterlijk een checkbox input element. Wat ik heb gedaan is een label en een `input type="checkbox"` gemaakt met een id. Ik heb daarna de input element verborgen met `display: none`. Als je op de label klikt dan wordt de verborgen checkbox aangevinkt.
+
+```html
+ <header>
+        <h1>Interactive digital firework showcase </h1>
+        <label for="change-modus" id="modus-btn">Change Modus</label>
+        <input type="checkbox" id="change-modus">
+    </header>
+```
+```css
+/* Button die verander de modus */
+/* Verbergt de checkbox */
+header input {
+  display: none;
+}
+
+header label {
+    background-color: salmon;
+    color: var(--dark-blue);
+    position: absolute;
+    right: 5em;
+    padding: 1em ;
+    border-radius: 1em; 
+    transition: 1s;
+}
+
+header label:hover{
+    cursor: pointer;
+    background-color: lightsalmon;
+}
+```
 
