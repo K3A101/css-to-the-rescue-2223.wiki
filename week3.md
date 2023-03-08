@@ -196,3 +196,4 @@ header h1:hover {
 }
 ```
 
+![geanimeerde gradient titel](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/poster-voor-readme.png)
