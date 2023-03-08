@@ -202,7 +202,7 @@ De onderdelen:
 
 ![](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/vakje-7.png)
 
-Hier is de code voor het maken van deze onderdeel:
+#### Hier is de code voor het maken van deze onderdeel:
 ```css
 
 /* het landschap */
