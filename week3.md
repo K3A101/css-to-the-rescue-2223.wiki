@@ -127,3 +127,13 @@ section:nth-of-type(4) figure figure {
 }
 
 ```
+
+***
+
+## Vuurwerk in de park
+In deze vakje heb ik weer met gradients gewerkt. Met de gradients heb ik een nieuwe landschap gemaakt. Jij kijkt naar een vuurwerkshow terwijl je in de park picnic. De picnic deken is gemaakt met conic gradients die herhaalt. De kleine vuurwerkjes zijn gemaakt met box-shadows die in de verte knippert. 
+Als je op de play aanvinkt dan start je een mini vuurwerkje in de voorgrond.
+Dus uiteindelijk heb ik een hele omgeving gemaakt. 
+
+![](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/picnic-show.png)
+)
