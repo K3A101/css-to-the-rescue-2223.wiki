@@ -4,13 +4,13 @@
 De opdracht die ik ga kiezen is de Interactieve vuurwerkshow. In deze week is meer week van planning. Ik heb een lijst gemaakt van css technieken die ik wil leren en mezelf verdiepen. 
 
 ## Inhoud
-- [CSS Technieken]()
-- [Code uitdagingen]()
-- [Eerste schetsen]()
-- [CSS Technieken in mijn schets]()
-- [Planning voor komende weken]()
-- [Voortgang 1]()
-- [Idee]()
+- [CSS Technieken](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#css-technieken)
+- [Code uitdagingen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#code-uitdagingen)
+- [Eerste schetsen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#eerste-schetsen)
+- [CSS Technieken in mijn schets](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#eerste-schetsen)
+- [Planning voor komende weken](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#planning-voor--komende-weken)
+- [Voortgang 1](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#voortgang-1)
+- [Idee](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week1#idee)
 
 ***
 
