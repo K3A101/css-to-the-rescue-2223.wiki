@@ -1,7 +1,13 @@
 # Week 3
 
-Gedaan:
-Gedaan:
+## Inhoud
+- [Wat heb ik gedaan](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#wat-ik-heb-gedaan)
+- [Vuurwerk in de park](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#vuurwerk-in-de-park)
+- [Laatste show: vuurwerk achter de bergen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#laatste-show-vuurwerk-achter-de-berg)
+- [Checkbox verbergen in een button](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#checkbox-verbergen-in-een-button)
+
+***
+## Wat heb ik gedaan:
 - Geëxperimenteerd met motion path
 - Opstapelende geanimeerde Gradients
 - interactie tovoegen
