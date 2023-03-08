@@ -1,11 +1,14 @@
 # Week 4 
+Dit is de laatste week voor de beeordelingsgesprek. In deze week heb ik  gefocust op de details en puntjes op de i.
+
+## Inhoud
 - [Wat heb ik gedaan](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#wat-ik-heb-gedaan)
 - [Vuurwerk in de park](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#vuurwerk-in-de-park)
 - [Laatste show: vuurwerk achter de bergen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#laatste-show-vuurwerk-achter-de-berg)
 - [Checkbox verbergen in een button](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#checkbox-verbergen-in-een-button)
 
-Dit is de laatste week voor de beeordelingsgesprek. In deze week heb ik  gefocust op de details en puntjes op de i.
 
+***
 ## Wat ik heb gedaan
 - De laatste vakje gevuld met animatie
 - Een beschrijving per vuurwerkshow
