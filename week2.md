@@ -1,5 +1,12 @@
 # Week 2
 
+## Inhoud
+- [Wat heb ik allemaal geleerd](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week2#wat-heb-ik-allemaal-geleerd)
+- [Scroll-snap](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week2#scroll-snap)
+- [Themasessies](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week2#thema-sessies)
+- [Eerste CSS Animatie](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week2#eerste-css-animatie)
+
+
 ## Wat heb ik allemaal geleerd
 
 Deze week ben ik begonnen met de eindopdracht. Ik heb tot nu toe de alyout van het prototype te maken. Ik ging dan aan de slag met scroll snap.
