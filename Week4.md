@@ -199,4 +199,6 @@ De onderdelen:
 - De sterrebn gemaakt met kleine witte box-shadows
 - De vuurwerk zelf zijn de 3D transform animatie
 
-![Laatste vakje](./images/vakje-7.png)
+
+![](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/vakje-7.png)
+
