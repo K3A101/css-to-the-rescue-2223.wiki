@@ -130,4 +130,69 @@ section:nth-of-type(4) figure figure {
 }
 
 ```
+***
+### Geanimeerde gradient op tekst.
+Tot nu heb ik gradients gebruikt bij de achtergrond van een container. Het is ook mogelijk om gradient te plaatsen als achtergrondkleur van tekst. Ik heb hiervoor `background-clip` gebruikt. Met background clip is het mogelijk om complexere achtergronden te creëren als tekst kleur. Zoals bijvoorbeeld een background-image, patronenen, bewegende kleuren etc. Voor  mijn eigen werk heb ik geanimeerde kleurverloop geplaatst die zich activeert wanneer de gebruiker op de tekst met zijn muis hovert. Hieronder laat ik de volledige code zien die ik heb gebruikt.
+
+#### HTML
+```html
+ <header>
+        <h1>Interactive digital firework showcase </h1>
+        <label for="change-modus" id="modus-btn">Change Modus</label>
+        <input type="checkbox" id="change-modus">
+    </header>
+
+```
+#### CSS
+```css
+header {
+    display: grid;
+    place-items: center;
+}
+
+/* De titel: Interactive firework showcase */
+header h1 {
+       background-image: linear-gradient(45deg,
+            crimson,
+            darkorange,
+            gold,
+            limegreen,
+            dodgerblue,
+            blueviolet,
+            crimson,
+            darkorange,
+            gold,
+            limegreen,
+            dodgerblue,
+            blueviolet,
+            crimson);
+
+    /* De background ga naaŕde text */
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: black;
+    font-size: 3vw;
+    padding: .5em;
+    animation: gradient-text 1s linear infinite;
+    background-position: left top;
+    background-size: 200% 200%;
+    animation-play-state: paused;
+}
+
+header h1:hover {
+    cursor: pointer;
+    animation-play-state: running;
+}
+
+@keyframes gradient-text {
+    0% {
+        background-position: left top;
+    }
+
+    100% {
+        background-position: right bottom;
+    }
+}
+```
 
