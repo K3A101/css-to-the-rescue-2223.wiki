@@ -12,7 +12,7 @@
 Deze week ben ik begonnen met de eindopdracht. Ik heb tot nu toe de alyout van het prototype te maken. Ik ging dan aan de slag met scroll snap.
 
 ### Scroll-snap
-Met scrollsnap kun je een vloeinde interactie maken zonder gebruik te maken van Javascript.
+Met scroll-snap kun je een vloeinde interactie maken zonder gebruik te maken van Javascript.
 
 Properties die nodig zijn:
 - scroll-snap-type
