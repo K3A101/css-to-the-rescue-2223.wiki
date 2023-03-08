@@ -25,3 +25,8 @@ Om de gradients te animeren kan ik de position en de size animeren.
 ## Opstapelende gradients
 Bij de opstapelende gradients ging ik animeren met gradients. Het is vakje met een regenboog bal, met achteraan drie soorten linear gradients. De twee diagonale linear gradients hebben harde lijnen en zijn kleiner. Verder heb je de normale linear gradient die heen en weer beweegt. 
 
+![Regenboog bal](https://github.com/K3A101/css-to-the-rescue-2223/blob/main/images/gradient-v3.png)
+)
+```css
+
+```
