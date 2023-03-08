@@ -1,9 +1,12 @@
 # Week 3
 
 Gedaan:
-- motion-path
-- gradients
+Gedaan:
+- Geëxperimenteerd met motion path
+- Opstapelende geanimeerde Gradients
 - interactie tovoegen
+- Inter lettertype gebruikt voor het project
+- Ervoor zorgen dat de animatie speelt waanneer de checkbox aangevinkt is. 
 
 
 ## Gradients
