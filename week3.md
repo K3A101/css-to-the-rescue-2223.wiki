@@ -1,10 +1,10 @@
 # Week 3
 
 ## Inhoud
-- [Wat heb ik gedaan](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#wat-ik-heb-gedaan)
-- [Vuurwerk in de park](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#vuurwerk-in-de-park)
-- [Laatste show: vuurwerk achter de bergen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#laatste-show-vuurwerk-achter-de-berg)
-- [Checkbox verbergen in een button](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#checkbox-verbergen-in-een-button)
+- [Wat heb ik gedaan](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week3#wat-heb-ik-gedaan)
+- [Gradients](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week3#gradients)
+- [Opstapelende Gradients](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week3#opstapelende-gradients)
+- [Geanimeerde gradients op tekst](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week3#geanimeerde-gradient-op-tekst)
 
 ***
 ## Wat heb ik gedaan:
