@@ -1,4 +1,9 @@
 # Week 4 
+- [Wat heb ik gedaan](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#wat-ik-heb-gedaan)
+- [Vuurwerk in de park](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#vuurwerk-in-de-park)
+- [Laatste show: vuurwerk achter de bergen](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#laatste-show-vuurwerk-achter-de-berg)
+- [Checkbox verbergen in een button](https://github.com/K3A101/css-to-the-rescue-2223/wiki/week4#checkbox-verbergen-in-een-button)
+
 Dit is de laatste week voor de beeordelingsgesprek. In deze week heb ik  gefocust op de details en puntjes op de i.
 
 ## Wat ik heb gedaan
@@ -190,7 +195,7 @@ body:has(#play-animation-6:checked) article div {
 }
 ```
 ---
-### Laatste show: Vuurwerk achter de berg
+### Laatste show: Vuurwerk achter de bergen
 De laatste vuurwerkshow is een combinatie van alle CSS technieken die ik de laatste vier weken had geleerd. Ik hebe gebruikt gemaakt van gradients, 3D transforms en box-shadows. Wat je ziet is vuurwerkshow die plaatsneem achter de bergen. 
 
 De onderdelen:
